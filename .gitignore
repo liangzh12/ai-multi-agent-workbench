@@ -1,0 +1,14 @@
+# Personal data
+*.docx
+*.doc
+
+# IDE / Editor configs
+.idea/
+.obsidian/
+
+# Build artifacts and temp
+.docx_build_*/
+.uploads/
+
+# Empty placeholder
+新建 文本文档.txt
